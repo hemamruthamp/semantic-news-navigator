@@ -1,0 +1,9 @@
+Electric Vehicles Reach Market Tipping Point
+
+Global EV sales surpassed 20 million units in 2024, representing 25% of all new car sales worldwide. China leads with 60% of global volume. BYD overtook Tesla as the world's largest EV manufacturer by units shipped, though Tesla retains premium segment dominance. Legacy automakers — Ford, GM, Volkswagen, Toyota — have all committed to 40-80% EV portfolios by 2030.
+
+New lithium iron phosphate and emerging solid-state batteries offer 500-mile range, 15-minute fast charging, 3,000-cycle lifespans, and significantly improved thermal safety. Battery pack costs fell to $98/kWh, below the $100 threshold analysts identify as gasoline-price parity. Total cost of ownership over 8 years is now lower for EVs in 35 of the 40 largest auto markets.
+
+Public fast charging infrastructure has expanded to 3.2 million stations globally. In the US, the NEVI program deployed 7,500 highway corridor chargers in 2024. Charging reliability — historically the top consumer complaint — improved to 95.4% uptime.
+
+Grid operators are implementing dynamic pricing and vehicle-to-grid (V2G) programmes that pay EV owners to discharge stored energy during peak demand. Ford and GM now offer V2G-capable vehicles that can power a home for three days during outages, creating a new category of resilient energy assets.

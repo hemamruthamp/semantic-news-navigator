@@ -1,0 +1,9 @@
+Brain-Computer Interfaces Enter Clinical Use
+
+Neuralink implanted its N1 chip in three paralysed patients who can now control computers and robotic limbs via thought alone. The device uses 1,024 electrodes on 64 flexible threads, each thinner than a human hair, inserted by a surgical robot with sub-millimetre precision. Latency from neural signal to action is under 3 milliseconds.
+
+Patient BK, a 34-year-old with ALS, can now type 40 words per minute using only motor imagery — faster than the previous world record for BCI typing. He can also control a wheelchair, smart home devices, and a prosthetic arm with 6 degrees of freedom.
+
+Competing non-invasive approaches using advanced dry EEG and machine learning are reaching 85% command accuracy in lab settings. Synchron's stentrode, threaded through blood vessels rather than surgically implanted, received FDA breakthrough device designation.
+
+Ethical concerns are mounting: neural data privacy, the right to cognitive liberty, insurance discrimination based on neural profiles, and the security vulnerabilities of internet-connected brain devices. Regulatory frameworks in the US, EU, and China are actively being developed. The global BCI market is forecast to reach $8.4 billion by 2030.

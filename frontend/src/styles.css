@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Reset & base ─────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: 'Mulish', sans-serif;
+  background: #07090f;
+  color: #e5e7eb;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ────────────────────────────────────────── */
+::-webkit-scrollbar       { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #0e1117; }
+::-webkit-scrollbar-thumb { background: #1f2937; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #374151; }
+
+/* ── Glass card ───────────────────────────────────────── */
+.glass {
+  background: rgba(22, 29, 39, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* ── Neon glow ────────────────────────────────────────── */
+.glow-neon   { box-shadow: 0 0 24px rgba(0,255,224,0.18), 0 0 60px rgba(0,255,224,0.06); }
+.glow-spark  { box-shadow: 0 0 24px rgba(123,97,255,0.22), 0 0 60px rgba(123,97,255,0.08); }
+.glow-ember  { box-shadow: 0 0 24px rgba(255,107,53,0.22), 0 0 60px rgba(255,107,53,0.08); }
+
+/* ── Text gradients ───────────────────────────────────── */
+.text-grad-neon {
+  background: linear-gradient(135deg, #00ffe0, #7b61ff);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.text-grad-warm {
+  background: linear-gradient(135deg, #ff6b35, #fbbf24);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+
+/* ── Shimmer skeleton ─────────────────────────────────── */
+.skeleton {
+  background: linear-gradient(90deg, #161d27 25%, #1f2937 50%, #161d27 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+
+/* ── Input focus ring ─────────────────────────────────── */
+.input-neon:focus {
+  outline: none;
+  border-color: rgba(0,255,224,0.5);
+  box-shadow: 0 0 0 3px rgba(0,255,224,0.08), 0 0 20px rgba(0,255,224,0.12);
+}
+
+/* ── Plotly overrides ─────────────────────────────────── */
+.js-plotly-plot .plotly .modebar { background: rgba(14,17,23,0.85) !important; }
+.js-plotly-plot .plotly .modebar-btn path { fill: #6b7280 !important; }

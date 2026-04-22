@@ -1,0 +1,7 @@
+Quantum Computing Achieves Room-Temperature Coherence
+
+Researchers at MIT achieved room-temperature quantum coherence for the first time, maintaining qubit stability for 10 milliseconds. Topological qubits protected by exotic material properties eliminate the need for extreme cooling. Traditional quantum computers require temperatures near absolute zero — hundreds of times colder than outer space — making them impractical for widespread deployment.
+
+The team used a novel class of topological materials where quantum states are protected by the geometry of the electron band structure rather than thermal isolation. This means environmental noise and vibration that would normally destroy quantum information cannot penetrate the topological protection barrier.
+
+In benchmark tests, the new qubits demonstrated gate fidelity above 99.9% at 23°C. IBM and Google have announced strategic partnerships to explore commercial applications. Potential near-term uses include drug discovery simulation, cryptography, logistics optimisation, and climate modelling. Analysts estimate commercial quantum advantage in targeted domains within five years.
